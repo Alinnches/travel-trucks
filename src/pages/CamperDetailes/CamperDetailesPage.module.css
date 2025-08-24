@@ -1,0 +1,404 @@
+.camperDetailesContainer {
+  padding: 48px 64px;
+}
+
+.camperTitle {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  color: var(--main);
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  column-gap: 16px;
+}
+
+.review {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--main);
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+}
+
+.rateIcon {
+  fill: var(--rating);
+}
+
+.location {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--main);
+  margin: 0;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  color: var(--main);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: 48px;
+  padding-bottom: 28px;
+}
+
+.camperImg {
+  width: 100%;
+  height: 312px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.descr {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: var(--text);
+  text-align: justify;
+  padding-bottom: 60px;
+}
+
+.tabs {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--gray-light);
+}
+
+.tabButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding-bottom: 24px;
+  border-bottom: 5px solid transparent;
+  transition: all 0.2s ease-in-out;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--main);
+}
+
+.active {
+  border-bottom: 5px solid var(--button);
+}
+.activeTab {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--main);
+  cursor: pointer;
+  padding-bottom: 24px;
+  text-align: center;
+}
+
+.columns {
+  display: flex;
+  gap: 40px;
+}
+
+.left {
+  flex: 2;
+}
+
+.leftFeatures {
+  background-color: var(--inputs);
+  border-radius: 10px;
+  padding: 44px 52px;
+}
+
+.right {
+  flex: 1;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 100px;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--badges);
+  mix-blend-mode: multiply;
+  border-radius: 100px;
+  height: 48px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--main);
+}
+
+.featureLabel {
+  font-family: var(--font-family);
+}
+
+.title {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--main);
+}
+
+.title::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: var(--gray-light);
+  margin-top: 24px;
+}
+
+.vehicleList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  list-style: none;
+  padding-top: 24px;
+}
+
+.listItem {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--main);
+}
+
+.vehicleLabel {
+  color: var(--main);
+  margin-bottom: 4px;
+}
+
+.vehicleValue {
+  font-weight: 600;
+}
+
+.reviews {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.reviewItem {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.avatar {
+  min-width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--badges);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatarText {
+  font-family: var(--font-family);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--button);
+}
+
+.reviewerName {
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--main);
+}
+
+.stars {
+  font-size: 16px;
+  color: var(--rating);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.comment {
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--text);
+  margin: 0;
+  text-align: justify;
+}
+
+.bookingBox {
+  border-radius: 10px;
+  padding: 44px 57px;
+  border: 1px solid var(--gray-light);
+  width: 641px;
+  display: flex;
+  flex-direction: column;
+}
+
+.bookTitle {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--main);
+}
+
+.bookDescr {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--gray);
+  padding-bottom: 24px;
+}
+
+.bookingForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.input {
+  border: none;
+  border-radius: 12px;
+  padding: 18px 337px 18px 18px;
+  width: 527px;
+  height: 60px;
+  background: var(--inputs);
+  outline: none;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--gray);
+}
+
+.textarea {
+  border: none;
+  border-radius: 10px;
+  padding: 18px 308px 76px 18px;
+  width: 527px;
+  height: 118px;
+  background: var(--inputs);
+  outline: none;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--gray);
+}
+
+.input:hover,
+.input:focus,
+.textarea:hover,
+.textarea:focus {
+  color: var(--main);
+}
+
+.react-datepicker {
+  font-family: var(--font-family);
+  border-radius: 12px 12px 0 0;
+  width: 276px;
+  height: 74px;
+}
+
+.react-datepicker__header {
+  border-bottom: 1px solid var(--gray-light);
+  padding: 16px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--main);
+}
+
+.react-datepicker__day-name {
+  color: var(--main);
+  font-weight: 600;
+}
+
+.react-datepicker__day {
+  color: var(--main);
+  font-weight: 500;
+  padding: 8px;
+  border-radius: 8px;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--text);
+}
+
+.react-datepicker__day:hover {
+  background-color: var(--accent-light);
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  border-radius: 32px;
+  background-color: var(--text);
+  color: white;
+}
+
+.btnContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.sendBtn {
+  border-radius: 200px;
+  width: 166px;
+  height: 56px;
+  display: inline-block;
+
+  color: var(--white);
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  background: var(--button);
+  text-align: center;
+  margin-top: 24px;
+  white-space: nowrap;
+}
+
+.sendBtn:hover {
+  background: var(--button-hover);
+}

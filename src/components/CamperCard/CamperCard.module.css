@@ -1,0 +1,147 @@
+.card {
+  display: flex;
+  gap: 24px;
+  border: 1px solid var(--gray-light);
+  border-radius: 20px;
+  padding: 24px;
+  width: 888px;
+  margin-bottom: 24px;
+}
+
+.cardImg {
+  border-radius: 10px;
+  height: 320px;
+  width: 292px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cardInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.cardTitle {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  color: var(--main);
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  color: var(--main);
+}
+
+.favoriteIcon {
+  cursor: pointer;
+  transition: fill 0.2 ease;
+}
+
+.favoriteIcon:hover,
+.favoriteIcon:focus {
+  fill: var(--button);
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  column-gap: 16px;
+  padding-top: 8px;
+}
+
+.review {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--main);
+}
+
+.rateIcon {
+  fill: var(--rating);
+}
+
+.location {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--main);
+  margin: 0;
+}
+
+.descr {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  padding-top: 24px;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 24px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 100px;
+  padding: 12px 18px;
+  height: 48px;
+  gap: 8px;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--main);
+  background: var(--badges);
+  mix-blend-mode: multiply;
+}
+
+.showMoreBtn {
+  border-radius: 200px;
+  width: 166px;
+  height: 56px;
+  display: inline-block;
+  color: var(--white);
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  background: var(--button);
+  text-align: center;
+  margin-top: 20px;
+  white-space: nowrap;
+}
+
+.showMoreBtn:hover {
+  background: var(--button-hover);
+}

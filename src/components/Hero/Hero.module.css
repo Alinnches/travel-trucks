@@ -1,0 +1,56 @@
+.heroContainer {
+  position: relative;
+  width: 100%;
+  background-image: image-set(
+    url("../../assets/img/hero-@1x.webp") 1x,
+    url("../../assets/img/hero-@2x.webp") 2x
+  );
+  background-repeat: no-repeat;
+  background-position: 50% 50%;
+  background-size: cover;
+  margin-top: 0;
+  height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  margin-left: 64px;
+  color: var(--inputs);
+  text-align: left;
+}
+
+.title {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 67%;
+  color: var(--inputs);
+  margin-bottom: 16px;
+}
+
+.descr {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  color: var(--inputs);
+  margin-bottom: 40px;
+}
+
+.button a {
+  display: inline-block;
+  color: var(--white);
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  padding: 16px 48px;
+  background: var(--button);
+  border-radius: 200px;
+  text-align: center;
+}
